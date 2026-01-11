@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "43013690952",
+    "project_id": "balance-pro-33886",
+    "storage_bucket": "balance-pro-33886.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:43013690952:android:56e4492c443bc1b5d2ea7d",
+        "android_client_info": {
+          "package_name": "com.example.balance_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjtr_nVz8rE68z7LmEt4LlZy5sUXNdUhs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
